@@ -1,5 +1,5 @@
 """
-Momentum + Risk Parity strategy with monthly rebalance.
+Momentum plus risk parity with monthly rebalance.
 SPY, QQQ, TLT, GLD
 
 At each month-end, rank assets by 6-month return. Only assets with positive
