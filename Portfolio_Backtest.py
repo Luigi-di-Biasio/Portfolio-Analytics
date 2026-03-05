@@ -1,18 +1,3 @@
-"""
-Momentum plus risk parity with monthly rebalance.
-SPY, QQQ, TLT, GLD
-
-At each month-end, rank assets by 6-month return. Only assets with positive
-momentum qualify. The top-K are weighted by inverse volatility. 
-
-Drawdown control: trend filter (SPY vs 10-month MA), equity concentration
-cap and vol targeting that scales the book down into cash when realised vol
-exceeds a target.
-
-Data is fetched from stooq.com (free, no API key). Outputs go into an
-`output/` folder.
-"""
-
 import warnings
 warnings.filterwarnings("ignore")
 
